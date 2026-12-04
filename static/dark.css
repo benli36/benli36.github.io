@@ -6,6 +6,7 @@
   --link-unvisited: lightskyblue;
   --link-visited: violet;
   --new-code: seagreen;
+  --accent-green: #80c7b3;
 
   /* semantic aliases */
   --bg-main: var(--background-primary);
@@ -49,4 +50,11 @@ code, pre {
   background-color: #161b22;
   color: var(--new-code);
   border-radius: 6px;
+}
+
+/* Name and Five Ps */
+.site-title,
+#papers > h2.papers-title,
+.col-right section > h2 {
+    color: var(--accent-green);
 }
